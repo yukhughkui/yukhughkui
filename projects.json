@@ -1,0 +1,511 @@
+{
+  "owner": "yukhughkui",
+  "site": "https://yukhughkui.github.io",
+  "profile_repo": "yukhughkui",
+  "stats": {
+    "languages": "06",
+    "principle": "01",
+    "principle_label": "原则：够用就好"
+  },
+  "exclude": [
+    "yukhughkui",
+    "yukhughkui.github.io",
+    "music"
+  ],
+  "projects": [
+    {
+      "repo": "qingdao",
+      "title": "qingdao · 轻岛",
+      "cat": "web",
+      "lang": "JavaScript",
+      "html_summary": "运动与习惯记录 × 体重趋势 × 小岛养成。网站版无需构建与后端，记录日常活动、积累能量、解锁岛上风景；体重只是可选记录，不作为奖励或评价依据。",
+      "readme_note": "运动与习惯记录、体重趋势与小岛养成",
+      "readme_tech": "JavaScript",
+      "tech": [
+        "JavaScript",
+        "习惯养成",
+        "本地存储"
+      ],
+      "links": [
+        {
+          "label": "源码 ↗",
+          "url": "https://github.com/yukhughkui/qingdao"
+        },
+        {
+          "label": "在线预览 ↗",
+          "url": "https://yukhughkui.github.io/qingdao/",
+          "live": true
+        }
+      ],
+      "readme_preview": "[↗](https://yukhughkui.github.io/qingdao/)",
+      "in_readme": true
+    },
+    {
+      "repo": "spc-charts",
+      "title": "spc-charts",
+      "cat": "web",
+      "lang": "HTML",
+      "html_summary": "SPC 控制图工具：覆盖 x̄-s / x̄-R / Me-R / I-MR / p / np / u / c 共 8 种常规控制图。38KB 单文件网页，贴入数据即出图，计算全在浏览器本地完成。",
+      "readme_note": "8 种常规控制图，贴数据即出图",
+      "readme_tech": "HTML",
+      "tech": [
+        "HTML",
+        "单文件",
+        "SPC",
+        "本地计算"
+      ],
+      "links": [
+        {
+          "label": "源码 ↗",
+          "url": "https://github.com/yukhughkui/spc-charts"
+        },
+        {
+          "label": "在线预览 ↗",
+          "url": "https://yukhughkui.github.io/spc-charts/",
+          "live": true
+        }
+      ],
+      "readme_preview": "[↗](https://yukhughkui.github.io/spc-charts/)",
+      "in_readme": true
+    },
+    {
+      "repo": "Table-tennis",
+      "title": "Table-tennis",
+      "cat": "web",
+      "lang": "HTML",
+      "html_summary": "课程作业，一个可以直接在浏览器里打开的乒乓球小页面。",
+      "readme_note": "",
+      "readme_tech": "",
+      "tech": [
+        "HTML",
+        "课程作业",
+        "在线可玩"
+      ],
+      "links": [
+        {
+          "label": "源码 ↗",
+          "url": "https://github.com/yukhughkui/Table-tennis"
+        },
+        {
+          "label": "在线预览 ↗",
+          "url": "https://yukhughkui.github.io/Table-tennis/",
+          "live": true
+        }
+      ],
+      "readme_preview": "",
+      "in_readme": false
+    },
+    {
+      "repo": "crimson-loong-replica",
+      "title": "crimson-loong-replica · 鲲鹏",
+      "cat": "web",
+      "lang": "HTML",
+      "html_summary": "复刻开源仓库 ChetasLua/crimson-loong：先逐字复刻并校验 SHA-256 一致确认差距，再用十二版迭代从零做出 90 秒单文件短片《鲲鹏》——渊、跃、化、飞。零外部素材，可交互跳帧，也导出成视频。",
+      "readme_note": "复刻开源仓库，十二版迭代做出 90 秒单文件短片《鲲鹏》",
+      "readme_tech": "HTML / Three.js",
+      "tech": [
+        "HTML",
+        "Three.js",
+        "GLSL",
+        "单文件短片"
+      ],
+      "links": [
+        {
+          "label": "源码 ↗",
+          "url": "https://github.com/yukhughkui/crimson-loong-replica"
+        },
+        {
+          "label": "在线观看 ↗",
+          "url": "https://yukhughkui.github.io/crimson-loong-replica/",
+          "live": true
+        },
+        {
+          "label": "下载视频 ↗",
+          "url": "https://raw.githubusercontent.com/yukhughkui/crimson-loong-replica/main/video/kunpeng-film.mp4"
+        }
+      ],
+      "readme_preview": "[网页 ↗](https://yukhughkui.github.io/crimson-loong-replica/) · [视频 ↗](https://raw.githubusercontent.com/yukhughkui/crimson-loong-replica/main/video/kunpeng-film.mp4)",
+      "in_readme": true,
+      "readme_title": "crimson-loong-replica"
+    },
+    {
+      "repo": "My-World",
+      "title": "My-World · 我的世界",
+      "cat": "web",
+      "lang": "HTML",
+      "html_summary": "「像写作一样，为自己构建一个世界」的起点。第一个作品是「湖心亭看雪 · 立体细节版」，一个可在线打开的单文件立体场景。",
+      "readme_note": "「我的世界」的起点，像写作一样为自己构建一个世界",
+      "readme_tech": "HTML / Three.js",
+      "tech": [
+        "HTML",
+        "3D 场景",
+        "构建中"
+      ],
+      "links": [
+        {
+          "label": "源码 ↗",
+          "url": "https://github.com/yukhughkui/My-World"
+        },
+        {
+          "label": "在线预览 ↗",
+          "url": "https://yukhughkui.github.io/My-World/%E5%B0%8F%E6%B5%8B%E8%AF%95.html",
+          "live": true
+        }
+      ],
+      "readme_preview": "[↗](https://yukhughkui.github.io/My-World/%E5%B0%8F%E6%B5%8B%E8%AF%95.html)",
+      "in_readme": true,
+      "readme_title": "My-World"
+    },
+    {
+      "repo": "rainy-night-convenience-corner",
+      "title": "rainy-night-convenience-corner",
+      "cat": "vision",
+      "lang": "HTML",
+      "html_summary": "同一提示词下四个模型的生成对照：混元 3 / Hy4 / DeepSeek-V4-Pro / DeepSeek-V4.1-Flash。三渲二卡通渲染的雨夜便利店微缩 3D，可拖拽旋转缩放。",
+      "readme_note": "四个模型同一提示词生成的雨夜便利店 3D 对照",
+      "readme_tech": "HTML / Three.js",
+      "tech": [
+        "HTML",
+        "Three.js",
+        "WebGL",
+        "模型对照"
+      ],
+      "links_class": "models",
+      "links": [
+        {
+          "label": "源码 ↗",
+          "url": "https://github.com/yukhughkui/rainy-night-convenience-corner"
+        },
+        {
+          "label": "混元 3 ↗",
+          "url": "https://yukhughkui.github.io/rainy-night-convenience-corner/",
+          "live": true
+        },
+        {
+          "label": "Hy4 ↗",
+          "url": "https://yukhughkui.github.io/rainy-night-convenience-corner/hy4.html",
+          "live": true
+        },
+        {
+          "label": "V4-Pro ↗",
+          "url": "https://yukhughkui.github.io/rainy-night-convenience-corner/deepseek-v4-pro.html",
+          "live": true
+        },
+        {
+          "label": "V4.1-Flash ↗",
+          "url": "https://yukhughkui.github.io/rainy-night-convenience-corner/deepseek-v4.1-flash.html",
+          "live": true
+        }
+      ],
+      "readme_preview": "[A ↗](https://yukhughkui.github.io/rainy-night-convenience-corner/) · [B ↗](https://yukhughkui.github.io/rainy-night-convenience-corner/hy4.html) · [C ↗](https://yukhughkui.github.io/rainy-night-convenience-corner/deepseek-v4-pro.html) · [D ↗](https://yukhughkui.github.io/rainy-night-convenience-corner/deepseek-v4.1-flash.html)",
+      "in_readme": true
+    },
+    {
+      "repo": "steel-defect-detection-cbam",
+      "title": "steel-defect-detection-cbam",
+      "cat": "vision",
+      "lang": "Python",
+      "html_summary": "NEU-DET 六类钢材表面缺陷识别：HOG+SVM / BaseCNN / CBAM-CNN 三级对比，附小样本实验与 Grad-CAM；网页版上传图片即可在浏览器本地识别。",
+      "readme_note": "HOG+SVM / BaseCNN / CBAM-CNN 三级对比 + Grad-CAM",
+      "readme_tech": "Python",
+      "tech": [
+        "Python",
+        "CBAM",
+        "Grad-CAM",
+        "浏览器推理"
+      ],
+      "links": [
+        {
+          "label": "源码 ↗",
+          "url": "https://github.com/yukhughkui/steel-defect-detection-cbam"
+        },
+        {
+          "label": "在线预览 ↗",
+          "url": "https://yukhughkui.github.io/steel-defect-detection-cbam/",
+          "live": true
+        }
+      ],
+      "readme_preview": "[↗](https://yukhughkui.github.io/steel-defect-detection-cbam/)",
+      "in_readme": true
+    },
+    {
+      "repo": "mnist-pca-ensemble",
+      "title": "mnist-pca-ensemble",
+      "cat": "vision",
+      "lang": "Python",
+      "html_summary": "PCA 特征降维 + 五种分类器软投票集成的手写数字识别，准确率 98.27%；含浏览器画板在线演示、一键复现实验与课程论文。",
+      "readme_note": "PCA 降维 + 五分类器软投票集成，98.27%",
+      "readme_tech": "Python",
+      "tech": [
+        "Python",
+        "PCA",
+        "集成分类",
+        "98.27%"
+      ],
+      "links": [
+        {
+          "label": "源码 ↗",
+          "url": "https://github.com/yukhughkui/mnist-pca-ensemble"
+        },
+        {
+          "label": "在线预览 ↗",
+          "url": "https://yukhughkui.github.io/mnist-pca-ensemble/",
+          "live": true
+        }
+      ],
+      "readme_preview": "[↗](https://yukhughkui.github.io/mnist-pca-ensemble/)",
+      "in_readme": true
+    },
+    {
+      "repo": "mask-detection-yolov8",
+      "title": "mask-detection-yolov8",
+      "cat": "vision",
+      "lang": "Python",
+      "html_summary": "YOLOv8n 摄像头实时口罩检测：绿框 Mask OK、红框 NO Mask，mAP50 76.2%。网页版可摄像头实时检测或上传图片，模型在浏览器本地运行。",
+      "readme_note": "YOLOv8n 摄像头实时口罩检测",
+      "readme_tech": "Python",
+      "tech": [
+        "Python",
+        "YOLOv8n",
+        "实时检测",
+        "浏览器推理"
+      ],
+      "links": [
+        {
+          "label": "源码 ↗",
+          "url": "https://github.com/yukhughkui/mask-detection-yolov8"
+        },
+        {
+          "label": "在线预览 ↗",
+          "url": "https://yukhughkui.github.io/mask-detection-yolov8/",
+          "live": true
+        }
+      ],
+      "readme_preview": "[↗](https://yukhughkui.github.io/mask-detection-yolov8/)",
+      "in_readme": true
+    },
+    {
+      "repo": "struggling-with-cat-dog-classification",
+      "title": "struggling-with-cat-dog-classification",
+      "cat": "vision",
+      "lang": "PyTorch",
+      "html_summary": "深度学习课程项目：自搭 CNN 对 ResNet18 迁移学习，四组对照实验覆盖数据增强、冻结与微调、分类头聚合；多种子复现报均值 ± 标准差，阶段 B 达 98.72% ± 0.18%。",
+      "readme_note": "猫狗分类课程项目：自搭 CNN 对 ResNet18，四组实验 + 多种子验证",
+      "readme_tech": "PyTorch",
+      "tech": [
+        "PyTorch",
+        "ResNet18",
+        "多种子验证",
+        "课程项目"
+      ],
+      "links": [
+        {
+          "label": "源码 ↗",
+          "url": "https://github.com/yukhughkui/struggling-with-cat-dog-classification"
+        }
+      ],
+      "readme_preview": "—",
+      "in_readme": true
+    },
+    {
+      "repo": "insta360-auto-archive",
+      "title": "insta360-auto-archive · 影石归档",
+      "cat": "tools",
+      "lang": "Python",
+      "html_summary": "插上 TF 卡双击一次：只挑 MP4、调用本机 CodecFoundry 以 AV1 压缩、用 NTFS 硬链接零占用中转，交给百度网盘自动备份。README 完整记下三次被推翻的方案与心路。",
+      "readme_note": "影石素材插卡后一键复制、AV1 压缩、硬链接中转交给网盘备份",
+      "readme_tech": "Python",
+      "tech": [
+        "Python",
+        "AV1",
+        "硬链接",
+        "本地自动化"
+      ],
+      "links": [
+        {
+          "label": "源码 ↗",
+          "url": "https://github.com/yukhughkui/insta360-auto-archive"
+        }
+      ],
+      "readme_preview": "—",
+      "in_readme": true,
+      "readme_title": "insta360-auto-archive"
+    },
+    {
+      "repo": "bilibili-video-ai-assistant",
+      "title": "bilibili-video-ai-assistant",
+      "cat": "tools",
+      "lang": "JavaScript",
+      "html_summary": "把适合文字表达的视频还原成可读文本：B 站 / YouTube 字幕总结、详细分段笔记、按时间点展开追问；无字幕时调用本地 Whisper 转写，音频不离开本机。Manifest V3 浏览器扩展。",
+      "readme_note": "B 站 / YouTube 字幕总结与分段问答，无字幕可本地 Whisper 转写",
+      "readme_tech": "JavaScript / Whisper",
+      "tech": [
+        "JavaScript",
+        "DeepSeek",
+        "Whisper",
+        "浏览器扩展"
+      ],
+      "links": [
+        {
+          "label": "源码 ↗",
+          "url": "https://github.com/yukhughkui/bilibili-video-ai-assistant"
+        }
+      ],
+      "readme_preview": "—",
+      "in_readme": true
+    },
+    {
+      "repo": "tapcounter",
+      "title": "tapcounter · 手机之问",
+      "cat": "mobile",
+      "lang": "Kotlin",
+      "html_summary": "每天到底点了多少次手机？通过无障碍服务统计点击、滑动、碰屏次数的本地安卓应用，不联网、不上传；v2.0 起更名「手机之问」，含五套主题。",
+      "readme_note": "无障碍服务统计点击、滑动、碰屏次数",
+      "readme_tech": "Kotlin",
+      "tech": [
+        "Kotlin",
+        "Android",
+        "无障碍服务",
+        "本地统计"
+      ],
+      "links": [
+        {
+          "label": "源码 ↗",
+          "url": "https://github.com/yukhughkui/tapcounter"
+        },
+        {
+          "label": "产品介绍 ↗",
+          "url": "https://yukhughkui.github.io/tapcounter/%E6%89%8B%E6%9C%BA%E4%B9%8B%E9%97%AE%E4%BA%A7%E5%93%81%E4%BB%8B%E7%BB%8D.html",
+          "live": true
+        },
+        {
+          "label": "下载 APK ↗",
+          "url": "https://github.com/yukhughkui/tapcounter/raw/main/apk/%E6%89%8B%E6%9C%BA%E4%B9%8B%E9%97%AE_v2.2.8.apk"
+        }
+      ],
+      "readme_preview": "[介绍 ↗](https://yukhughkui.github.io/tapcounter/%E6%89%8B%E6%9C%BA%E4%B9%8B%E9%97%AE%E4%BA%A7%E5%93%81%E4%BB%8B%E7%BB%8D.html) · [APK ↗](https://github.com/yukhughkui/tapcounter/raw/main/apk/%E6%89%8B%E6%9C%BA%E4%B9%8B%E9%97%AE_v2.2.8.apk)",
+      "in_readme": true
+    },
+    {
+      "repo": "guangyin-changhe",
+      "title": "guangyin-changhe · 光阴长河",
+      "cat": "mobile",
+      "lang": "Java",
+      "html_summary": "已在此间，前路尚有。以写意河流记录走过的时光与按预期寿命推算的剩余岁月，含 2×2 / 4×2 桌面小组件；另有免安装网页版，数据只留本地。",
+      "readme_note": "写意河流记录已在此间与前路尚有，含桌面小组件",
+      "readme_tech": "Java / HTML",
+      "tech": [
+        "Java",
+        "Android",
+        "桌面小组件",
+        "网页版"
+      ],
+      "links": [
+        {
+          "label": "源码 ↗",
+          "url": "https://github.com/yukhughkui/guangyin-changhe"
+        },
+        {
+          "label": "在线预览 ↗",
+          "url": "https://yukhughkui.github.io/guangyin-changhe/",
+          "live": true
+        },
+        {
+          "label": "下载 APK ↗",
+          "url": "https://github.com/yukhughkui/guangyin-changhe/releases/latest/download/guangyin-changhe.apk"
+        }
+      ],
+      "readme_preview": "[网页 ↗](https://yukhughkui.github.io/guangyin-changhe/) · [APK ↗](https://github.com/yukhughkui/guangyin-changhe/releases/latest/download/guangyin-changhe.apk)",
+      "in_readme": true
+    },
+    {
+      "repo": "pumpkins-vs-monsters-chinese",
+      "title": "pumpkins-vs-monsters-chinese",
+      "cat": "reverse",
+      "lang": "Android",
+      "html_summary": "南瓜大战僵尸 · AI 辅助逆向汉化。破解 .PGT 贴图封装，把 1017 张界面贴图逐张重绘成中文并重签名；另有调整数值的爽玩版，两个 APK 可直接下载。",
+      "readme_note": "AI 辅助逆向汉化，1017 张贴图逐张重绘，两个 APK 版本",
+      "readme_tech": "安卓逆向 / 贴图重绘",
+      "tech": [
+        "安卓逆向",
+        "贴图重绘",
+        "重签名"
+      ],
+      "style": "wide-row",
+      "links": [
+        {
+          "label": "源码 ↗",
+          "url": "https://github.com/yukhughkui/pumpkins-vs-monsters-chinese"
+        },
+        {
+          "label": "中文版 APK ↗",
+          "url": "https://github.com/yukhughkui/pumpkins-vs-monsters-chinese/releases/download/v1.0/PumpkinsVsMonsters-CN-v16.0.apk"
+        },
+        {
+          "label": "爽玩版 APK ↗",
+          "url": "https://github.com/yukhughkui/pumpkins-vs-monsters-chinese/releases/download/v1.1/PumpkinsVsMonsters-CN-Plus-v16.0.apk"
+        }
+      ],
+      "readme_preview": "[中文版 ↗](https://github.com/yukhughkui/pumpkins-vs-monsters-chinese/releases/download/v1.0/PumpkinsVsMonsters-CN-v16.0.apk) · [爽玩版 ↗](https://github.com/yukhughkui/pumpkins-vs-monsters-chinese/releases/download/v1.1/PumpkinsVsMonsters-CN-Plus-v16.0.apk)",
+      "in_readme": true
+    },
+    {
+      "repo": "fable-games",
+      "title": "fable-games · 七款单文件网页游戏",
+      "cat": "games",
+      "lang": "HTML",
+      "html_summary": "受 Fable 5.2 启发：画面由 Canvas / WebGL 逐像素生成，音乐与音效由 Web Audio 实时合成，零素材、零依赖。七款各一种画种与玩法，点开即玩。",
+      "readme_note": "传灯 / 鹤渡 / 星弦 / 星槎 / 落款 / 相位穿梭 / 折光协议，画面与音乐全由代码生成",
+      "readme_tech": "HTML / Canvas / Web Audio",
+      "tech": [
+        "单文件",
+        "Canvas",
+        "Web Audio"
+      ],
+      "style": "wide-row wide-row-games",
+      "links": [
+        {
+          "label": "源码 ↗",
+          "url": "https://github.com/yukhughkui/fable-games"
+        },
+        {
+          "label": "传灯 ↗",
+          "url": "https://yukhughkui.github.io/fable-games/passing-lamp/",
+          "live": true
+        },
+        {
+          "label": "鹤渡 ↗",
+          "url": "https://yukhughkui.github.io/fable-games/azure-crane/",
+          "live": true
+        },
+        {
+          "label": "星弦 ↗",
+          "url": "https://yukhughkui.github.io/fable-games/astral-chord/",
+          "live": true
+        },
+        {
+          "label": "星槎 ↗",
+          "url": "https://yukhughkui.github.io/fable-games/lumen-drift/",
+          "live": true
+        },
+        {
+          "label": "落款 ↗",
+          "url": "https://yukhughkui.github.io/fable-games/luokuan/",
+          "live": true
+        },
+        {
+          "label": "相位穿梭 ↗",
+          "url": "https://yukhughkui.github.io/fable-games/phase-drift/",
+          "live": true
+        },
+        {
+          "label": "折光协议 ↗",
+          "url": "https://yukhughkui.github.io/fable-games/refraction-protocol/",
+          "live": true
+        }
+      ],
+      "readme_preview": "[传灯 ↗](https://yukhughkui.github.io/fable-games/passing-lamp/) · [鹤渡 ↗](https://yukhughkui.github.io/fable-games/azure-crane/) · [星弦 ↗](https://yukhughkui.github.io/fable-games/astral-chord/) · [星槎 ↗](https://yukhughkui.github.io/fable-games/lumen-drift/) · [落款 ↗](https://yukhughkui.github.io/fable-games/luokuan/) · [相位穿梭 ↗](https://yukhughkui.github.io/fable-games/phase-drift/) · [折光协议 ↗](https://yukhughkui.github.io/fable-games/refraction-protocol/)",
+      "in_readme": true
+    }
+  ]
+}
