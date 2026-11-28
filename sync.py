@@ -159,12 +159,15 @@ def render_readme(template, data):
     total = len(projects)
     live_count = sum(1 for p in projects if any(l.get("live") for l in p.get("links", [])))
 
-    rows = []
+    table_lines = [
+        "| 项目 | 一句话 | 技术 | 预览 / 下载 |",
+        "| :--- | :--- | :--- | :---: |",
+    ]
     for p in projects:
         if not p.get("in_readme", True):
             continue
         title = p.get("readme_title", p["title"])
-        rows.append("| [{}]({}) | {} | {} | {} |".format(
+        table_lines.append("| [{}]({}) | {} | {} | {} |".format(
             title, REPO_URL.format(owner=OWNER, repo=p["repo"]),
             p.get("readme_note", ""), p.get("readme_tech", ""),
             p.get("readme_preview", "—"),
@@ -176,8 +179,8 @@ def render_readme(template, data):
             SITE, total, live_count),
     )
     out = replace_block(
-        out, "<!-- SYNC:ROWS -->", "<!-- SYNC:ROWS_END -->",
-        "\n" + "\n".join(rows) + "\n\n",
+        out, "<!-- SYNC:TABLE -->", "<!-- SYNC:TABLE_END -->",
+        "\n" + "\n".join(table_lines) + "\n",
     )
     out = replace_inline(
         out, "<!-- SYNC:COUNT -->", "<!-- SYNC:COUNT_END -->", str(total),
