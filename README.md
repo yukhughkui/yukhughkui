@@ -22,7 +22,7 @@
 - 也做 **AI 辅助的安卓逆向**：破解老手游的贴图封装，把 1017 张界面贴图逐张重绘成中文
 - 还复刻了一部 **90 秒单文件短片《鲲鹏》**，从逐字复刻开源仓库到十二版迭代做出自己的画面
 <!-- SYNC:ABOUT_COUNT -->
-- 个人作品集：[yukhughkui.github.io](https://yukhughkui.github.io/) · 16 个项目、12 个在线预览与说明
+- 个人作品集：[yukhughkui.github.io](https://yukhughkui.github.io/) · 17 个项目、13 个在线预览与说明
 <!-- SYNC:ABOUT_COUNT_END -->
 
 ---
@@ -58,11 +58,12 @@
 | [guangyin-changhe · 光阴长河](https://github.com/yukhughkui/guangyin-changhe) | 写意河流记录已在此间与前路尚有，含桌面小组件 | Java / HTML | [网页 ↗](https://yukhughkui.github.io/guangyin-changhe/) · [APK ↗](https://github.com/yukhughkui/guangyin-changhe/releases/latest/download/guangyin-changhe.apk) |
 | [pumpkins-vs-monsters-chinese](https://github.com/yukhughkui/pumpkins-vs-monsters-chinese) | AI 辅助逆向汉化，1017 张贴图逐张重绘，两个 APK 版本 | 安卓逆向 / 贴图重绘 | [中文版 ↗](https://github.com/yukhughkui/pumpkins-vs-monsters-chinese/releases/download/v1.0/PumpkinsVsMonsters-CN-v16.0.apk) · [爽玩版 ↗](https://github.com/yukhughkui/pumpkins-vs-monsters-chinese/releases/download/v1.1/PumpkinsVsMonsters-CN-Plus-v16.0.apk) |
 | [fable-games · 七款单文件网页游戏](https://github.com/yukhughkui/fable-games) | 传灯 / 鹤渡 / 星弦 / 星槎 / 落款 / 相位穿梭 / 折光协议，画面与音乐全由代码生成 | HTML / Canvas / Web Audio | [传灯 ↗](https://yukhughkui.github.io/fable-games/passing-lamp/) · [鹤渡 ↗](https://yukhughkui.github.io/fable-games/azure-crane/) · [星弦 ↗](https://yukhughkui.github.io/fable-games/astral-chord/) · [星槎 ↗](https://yukhughkui.github.io/fable-games/lumen-drift/) · [落款 ↗](https://yukhughkui.github.io/fable-games/luokuan/) · [相位穿梭 ↗](https://yukhughkui.github.io/fable-games/phase-drift/) · [折光协议 ↗](https://yukhughkui.github.io/fable-games/refraction-protocol/) |
+| [final-week-simulator](https://github.com/yukhughkui/final-week-simulator) | 期末周模拟器·考试周破防：致敬B站《考试周破防》的单文件视觉小说模拟游戏。三渲二画风、8首CC-BY场景BGM、感觉减20铁律、离线可玩。 | HTML | [↗](https://yukhughkui.github.io/final-week-simulator/) |
 <!-- SYNC:TABLE_END -->
 
 <sub>A 混元 3 · B Hy4 · C DeepSeek-V4-Pro · D DeepSeek-V4.1-Flash</sub>
 
-<sub><a href="https://yukhughkui.github.io/">→ 作品集里看全部 <!-- SYNC:COUNT -->16<!-- SYNC:COUNT_END --> 个项目</a> · <a href="https://github.com/yukhughkui?tab=repositories">全部仓库</a></sub>
+<sub><a href="https://yukhughkui.github.io/">→ 作品集里看全部 <!-- SYNC:COUNT -->17<!-- SYNC:COUNT_END --> 个项目</a> · <a href="https://github.com/yukhughkui?tab=repositories">全部仓库</a></sub>
 
 ---
 

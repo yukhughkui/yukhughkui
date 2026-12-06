@@ -506,6 +506,32 @@
       ],
       "readme_preview": "[传灯 ↗](https://yukhughkui.github.io/fable-games/passing-lamp/) · [鹤渡 ↗](https://yukhughkui.github.io/fable-games/azure-crane/) · [星弦 ↗](https://yukhughkui.github.io/fable-games/astral-chord/) · [星槎 ↗](https://yukhughkui.github.io/fable-games/lumen-drift/) · [落款 ↗](https://yukhughkui.github.io/fable-games/luokuan/) · [相位穿梭 ↗](https://yukhughkui.github.io/fable-games/phase-drift/) · [折光协议 ↗](https://yukhughkui.github.io/fable-games/refraction-protocol/)",
       "in_readme": true
+    },
+    {
+      "repo": "final-week-simulator",
+      "title": "final-week-simulator",
+      "cat": "games",
+      "lang": "HTML",
+      "html_summary": "期末周模拟器·考试周破防：致敬B站《考试周破防》的单文件视觉小说模拟游戏。三渲二画风、8首CC-BY场景BGM、感觉减20铁律、离线可玩。",
+      "readme_note": "期末周模拟器·考试周破防：致敬B站《考试周破防》的单文件视觉小说模拟游戏。三渲二画风、8首CC-BY场景BGM、感觉减20铁律、离线可玩。",
+      "readme_tech": "HTML",
+      "tech": [
+        "HTML"
+      ],
+      "links": [
+        {
+          "label": "源码 ↗",
+          "url": "https://github.com/yukhughkui/final-week-simulator"
+        },
+        {
+          "label": "在线预览 ↗",
+          "url": "https://yukhughkui.github.io/final-week-simulator/",
+          "live": true
+        }
+      ],
+      "readme_preview": "[↗](https://yukhughkui.github.io/final-week-simulator/)",
+      "in_readme": true,
+      "auto": true
     }
   ]
 }
