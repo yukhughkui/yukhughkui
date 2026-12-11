@@ -532,6 +532,48 @@
       "readme_preview": "[↗](https://yukhughkui.github.io/final-week-simulator/)",
       "in_readme": true,
       "auto": true
+    },
+    {
+      "repo": "from-cnn-to-rnn-lstm",
+      "title": "from-cnn-to-rnn-lstm",
+      "cat": "vision",
+      "lang": "Python",
+      "html_summary": "从 CNN 图像分类到 RNN/LSTM 文本生成：安娜·卡列尼娜字符级 LSTM、GPT-2 零样本与 LoRA、BPC/ROUGE 评估、龙族中文拓展",
+      "readme_note": "从 CNN 图像分类到 RNN/LSTM 文本生成：安娜·卡列尼娜字符级 LSTM、GPT-2 零样本与 LoRA、BPC/ROUGE 评估、龙族中文拓展",
+      "readme_tech": "Python",
+      "tech": [
+        "Python"
+      ],
+      "links": [
+        {
+          "label": "源码 ↗",
+          "url": "https://github.com/yukhughkui/from-cnn-to-rnn-lstm"
+        }
+      ],
+      "readme_preview": "—",
+      "in_readme": true,
+      "auto": true
+    },
+    {
+      "repo": "jieshua-lite",
+      "title": "jieshua-lite",
+      "cat": "mobile",
+      "lang": "Java",
+      "html_summary": "微信卸不掉，视频号又塞在微信里，所以拦的不是 App 而是页面：认出视频号页面就退回桌面，聊天支付照常用；其它黑名单 App 一进前台也直接退回。",
+      "readme_note": "微信卸不掉，视频号又塞在微信里，所以拦的不是 App 而是页面：认出视频号页面就退回桌面，聊天支付照常用；其它黑名单 App 一进前台也直接退回。",
+      "readme_tech": "Java",
+      "tech": [
+        "Java"
+      ],
+      "links": [
+        {
+          "label": "源码 ↗",
+          "url": "https://github.com/yukhughkui/jieshua-lite"
+        }
+      ],
+      "readme_preview": "—",
+      "in_readme": true,
+      "auto": true
     }
   ]
 }
