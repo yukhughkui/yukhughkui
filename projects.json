@@ -574,6 +574,53 @@
       "readme_preview": "—",
       "in_readme": true,
       "auto": true
+    },
+    {
+      "repo": "star-drift",
+      "title": "star-drift",
+      "cat": "games",
+      "lang": "HTML",
+      "html_summary": "星际漫游 Star Drift — 浏览器运行的沉浸式太空探索开放世界游戏，真实天文与昼夜联动",
+      "readme_note": "星际漫游 Star Drift — 浏览器运行的沉浸式太空探索开放世界游戏，真实天文与昼夜联动",
+      "readme_tech": "HTML",
+      "tech": [
+        "HTML"
+      ],
+      "links": [
+        {
+          "label": "源码 ↗",
+          "url": "https://github.com/yukhughkui/star-drift"
+        },
+        {
+          "label": "在线预览 ↗",
+          "url": "https://yukhughkui.github.io/star-drift/",
+          "live": true
+        }
+      ],
+      "readme_preview": "[↗](https://yukhughkui.github.io/star-drift/)",
+      "in_readme": true,
+      "auto": true
+    },
+    {
+      "repo": "poetry-moon-and-two-styles",
+      "title": "poetry-moon-and-two-styles",
+      "cat": "web",
+      "lang": "HTML",
+      "html_summary": "古诗词里的月亮（WebGL 3D 月相 + 随朝代切换的程序化古风配乐）与豪放婉约双栏对照 · 单文件交互网页",
+      "readme_note": "古诗词里的月亮（WebGL 3D 月相 + 随朝代切换的程序化古风配乐）与豪放婉约双栏对照 · 单文件交互网页",
+      "readme_tech": "HTML",
+      "tech": [
+        "HTML"
+      ],
+      "links": [
+        {
+          "label": "源码 ↗",
+          "url": "https://github.com/yukhughkui/poetry-moon-and-two-styles"
+        }
+      ],
+      "readme_preview": "—",
+      "in_readme": true,
+      "auto": true
     }
   ]
 }

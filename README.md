@@ -22,7 +22,7 @@
 - 也做 **AI 辅助的安卓逆向**：破解老手游的贴图封装，把 1017 张界面贴图逐张重绘成中文
 - 还复刻了一部 **90 秒单文件短片《鲲鹏》**，从逐字复刻开源仓库到十二版迭代做出自己的画面
 <!-- SYNC:ABOUT_COUNT -->
-- 个人作品集：[yukhughkui.github.io](https://yukhughkui.github.io/) · 19 个项目、13 个在线预览与说明
+- 个人作品集：[yukhughkui.github.io](https://yukhughkui.github.io/) · 21 个项目、14 个在线预览与说明
 <!-- SYNC:ABOUT_COUNT_END -->
 
 ---
@@ -61,11 +61,13 @@
 | [final-week-simulator](https://github.com/yukhughkui/final-week-simulator) | 期末周模拟器·考试周破防：致敬B站《考试周破防》的单文件视觉小说模拟游戏。三渲二画风、8首CC-BY场景BGM、感觉减20铁律、离线可玩。 | HTML | [↗](https://yukhughkui.github.io/final-week-simulator/) |
 | [from-cnn-to-rnn-lstm](https://github.com/yukhughkui/from-cnn-to-rnn-lstm) | 从 CNN 图像分类到 RNN/LSTM 文本生成：安娜·卡列尼娜字符级 LSTM、GPT-2 零样本与 LoRA、BPC/ROUGE 评估、龙族中文拓展 | Python | — |
 | [jieshua-lite](https://github.com/yukhughkui/jieshua-lite) | 微信卸不掉，视频号又塞在微信里，所以拦的不是 App 而是页面：认出视频号页面就退回桌面，聊天支付照常用；其它黑名单 App 一进前台也直接退回。 | Java | — |
+| [star-drift](https://github.com/yukhughkui/star-drift) | 星际漫游 Star Drift — 浏览器运行的沉浸式太空探索开放世界游戏，真实天文与昼夜联动 | HTML | [↗](https://yukhughkui.github.io/star-drift/) |
+| [poetry-moon-and-two-styles](https://github.com/yukhughkui/poetry-moon-and-two-styles) | 古诗词里的月亮（WebGL 3D 月相 + 随朝代切换的程序化古风配乐）与豪放婉约双栏对照 · 单文件交互网页 | HTML | — |
 <!-- SYNC:TABLE_END -->
 
 <sub>A 混元 3 · B Hy4 · C DeepSeek-V4-Pro · D DeepSeek-V4.1-Flash</sub>
 
-<sub><a href="https://yukhughkui.github.io/">→ 作品集里看全部 <!-- SYNC:COUNT -->19<!-- SYNC:COUNT_END --> 个项目</a> · <a href="https://github.com/yukhughkui?tab=repositories">全部仓库</a></sub>
+<sub><a href="https://yukhughkui.github.io/">→ 作品集里看全部 <!-- SYNC:COUNT -->21<!-- SYNC:COUNT_END --> 个项目</a> · <a href="https://github.com/yukhughkui?tab=repositories">全部仓库</a></sub>
 
 ---
 
