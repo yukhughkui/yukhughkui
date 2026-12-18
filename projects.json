@@ -621,6 +621,27 @@
       "readme_preview": "—",
       "in_readme": true,
       "auto": true
+    },
+    {
+      "repo": "bilibili-search-purify",
+      "title": "bilibili-search-purify",
+      "cat": "web",
+      "lang": "JavaScript",
+      "html_summary": "Edge/Chrome 扩展：接管 B 站搜索结果页，剔除广告与投流、按检索意图重排，原生卡片就地改造，每条结果可解释",
+      "readme_note": "Edge/Chrome 扩展：接管 B 站搜索结果页，剔除广告与投流、按检索意图重排，原生卡片就地改造，每条结果可解释",
+      "readme_tech": "JavaScript",
+      "tech": [
+        "JavaScript"
+      ],
+      "links": [
+        {
+          "label": "源码 ↗",
+          "url": "https://github.com/yukhughkui/bilibili-search-purify"
+        }
+      ],
+      "readme_preview": "—",
+      "in_readme": true,
+      "auto": true
     }
   ]
 }
